@@ -9,3 +9,5 @@
 [p3express](p3express)
 
 [PERT](img/PERT.pdf)
+
+[12 факторов](12 факторов)
