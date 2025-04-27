@@ -10,4 +10,4 @@
 
 [PERT](img/PERT.pdf)
 
-[12 факторов](12 факторов)
+[12 факторов](https://github.com/JunnaVz/PikaClean/wiki/12-факторов)
